@@ -79,15 +79,3 @@ jupyter notebook
 ```
 
 Open the notebook and execute all cells.
-
-## Project Structure
-
-```text
-Crop-Recommendation-System/
-│
-├── data.csv
-├── Crop_Recommendation.ipynb
-├── requirements.txt
-├── images/
-└── README.md
-```
