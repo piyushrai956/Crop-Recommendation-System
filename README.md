@@ -64,14 +64,6 @@ The model uses the following parameters:
 * Built a crop recommendation model using environmental and soil parameters.
 * Generated visual insights for agricultural decision-making.
 
-## Installation
-
-```bash
-git clone https://github.com/yourusername/crop-recommendation-system.git
-cd crop-recommendation-system
-pip install -r requirements.txt
-```
-
 ## Run
 
 ```bash
